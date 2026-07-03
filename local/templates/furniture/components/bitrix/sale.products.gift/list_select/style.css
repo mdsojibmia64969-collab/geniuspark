@@ -1,0 +1,119 @@
+/* Подарки */
+
+.gift_wrp{
+    padding-top: 16px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.gift_btn{
+    width: 100%;
+    height: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #DD7575;
+    font-size: 12px;
+    line-height: 15px;
+    color: #DD7575;
+    cursor: pointer;
+    position: relative;
+    padding-right: 15px;
+    transition: 0.35s all ease;
+}
+.gift_btn:hover {
+    background: #DD7575;
+    color: #fff;
+}
+.gift_btn svg path {
+    transition: 0.35s all ease;
+}
+.gift_btn:hover svg path{
+    fill: #fff;
+}
+.gift_btn:active {
+    background: #c56b6b;
+    border: 1px solid #c56b6b;
+}
+.gift_btn:hover:after {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='9' fill='none' viewBox='0 0 9 9'%3E%3Cpath fill='%23ffffff' d='M4.17 8.34l4.17-4.17H0l4.17 4.17z'/%3E%3C/svg%3E%0A");
+}
+.gift_btn:after{
+    position: absolute;
+    right: 11.66px;
+    top: 50%;
+    transform: translate(0%, -50%);
+    content: '';
+    width: 9px;
+    height: 9px;
+    transition: 0.35s all ease;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='9' fill='none' viewBox='0 0 9 9'%3E%3Cpath fill='%23DD7575' d='M4.17 8.34l4.17-4.17H0l4.17 4.17z'/%3E%3C/svg%3E%0A");
+}
+.gift_btn .icon-gift{
+    margin-right: 10px;
+    position: relative;
+    top: -2px;
+}
+.gift_content_wrapper{
+    background: #FFFFFF;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px 18px;
+    padding-right: 19px;
+    position: absolute;
+    z-index: 10;
+    cursor: auto!important;
+    width: calc(100% - 38px);
+    display: none;
+    max-height: 305px;
+}
+.gift_content{
+    max-height: 260px;
+    overflow: hidden;
+}
+.gift-item{
+    display: flex;
+    align-items: flex-start;
+    border: 1px solid transparent;
+    padding: 0px 10px;
+    cursor: pointer;
+    transition: .3s;
+}
+.gift_content_wrapper .nicescroll-rails.nicescroll-rails-vr{
+    left: auto!important;
+    right: 10px!important;
+}
+.gift-item:hover span{
+    color: var(--main_color_hover);
+}
+.gift-item:hover{
+    color: var(--main_color);
+    background: #f8f9fa;
+}
+.gift-item:not(:last-child){
+    margin-bottom: 6px;
+}
+.gift-item.selected{
+    background: rgba(255, 248, 214, 0.3);
+    border-color: #FED953;
+}
+.gift-item_img_cont{
+    width: 42px;
+    height: 47px;
+    margin-right: 12px;
+}
+.gift-item_img_cont img{
+    max-width: 42px;
+    height: 47px;
+    object-fit: contain;
+}
+.gift-item span{
+    font-size: 12px;
+    line-height: 15px;
+    color: var(--main_font_color);
+    padding: 8px 0;
+    height: 38px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}

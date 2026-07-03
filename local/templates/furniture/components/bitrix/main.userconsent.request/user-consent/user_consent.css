@@ -1,0 +1,204 @@
+.main-user-consent-request a {
+	cursor: pointer;
+}
+
+.main-user-consent-request-popup {
+	position: fixed;
+	top: 0;
+	left: 0;
+	bottom: 0;
+	right: 0;
+	background-color: rgba(0,0,0,0.2);
+	overflow: hidden;
+	z-index: 9000;
+}
+
+.main-user-consent-request-popup-cont {
+	min-height: 290px; /* loader magic */
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	margin: 0 auto;
+	padding: 20px;
+	min-width: 320px;
+	background: #fff;
+	text-align: center;
+	-webkit-transform: translate(-50%, -50%);
+	transform: translate(-50%, -50%);
+	-webkit-border-radius: 5px;
+	border-radius: 0px;
+	box-shadow: 0px 6px 10px rgb(0 0 0 / 10%);
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box;
+	overflow-y: auto;
+	-webkit-overflow-scrolling:touch;
+	width: 95%;
+	max-width: 600px;
+}
+
+.main-user-consent-request-popup-header {
+	margin-bottom: 20px;
+	font-size: 20px;
+	font-weight: 900;
+	color: var(--main_font_color);
+	text-align: left;
+	max-width: 590px;
+	width: 100%;
+}
+
+.main-user-consent-request-popup-textarea-block {
+	margin: 0 0 20px 0;
+}
+
+.main-user-consent-request-popup-buttons span{
+	font-weight: 500;
+}
+
+.main-user-consent-request-popup-button {
+	display: block;
+	white-space: nowrap;
+	-webkit-font-smoothing: antialiased;
+	cursor: pointer;
+}
+
+.main-user-consent-request-popup-button-acc {}
+.main-user-consent-request-popup-button-acc:hover {}
+.main-user-consent-request-popup-button-rej {}
+.main-user-consent-request-popup-button-rej:hover {}
+
+.main-user-consent-request-popup-text {
+	padding: 5px 10px;
+	width: 100%;
+	height: 240px;
+	border: 1px solid #999;
+	background: #fff;
+	box-sizing: border-box;
+	outline: none;
+	-moz-appearance: none;
+	resize: none;
+	font-size: 14px;
+}
+
+/** LOADER **/
+.main-user-consent-request-loader {
+	position: relative;
+	height: 100px;
+	width: 100px;
+	margin: 0 auto;
+	-webkit-transform: translate(0, 50%);
+	transform: translate(0, 50%);
+}
+
+.main-user-consent-request-path {
+	stroke: #80868e;
+	stroke-dasharray: 100, 200;
+}
+
+.main-user-consent-request-loader:before {
+	content: '';
+	display: block;
+	padding-top: 100%;
+}
+
+.main-user-consent-request-circular {
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	margin: auto;
+	height: inherit;
+	width: inherit;
+	-webkit-animation: rotate 1s linear infinite;
+	animation: rotate 1s linear infinite;
+	-webkit-transform-origin: center center;
+	transform-origin: center center;
+}
+
+.main-user-consent-request-path {
+	stroke: #ccc;
+	stroke-dasharray: 60, 200;
+	stroke-dashoffset: 0;
+	-webkit-animation: dash 1.5s ease-in-out infinite;
+	animation: dash 1.5s ease-in-out infinite;
+	stroke-linecap: round;
+}
+
+.main-user-consent-request-announce{
+	cursor: pointer;
+	color: var(--main_font_color);
+	font-size:11px;
+	line-height: 15px;
+	font-weight: normal;
+	display: flex;
+	transition: .2s ease-in-out;
+}
+.bx_subscribe_checkbox_container:hover .main-user-consent-request-announce {
+	border-bottom: transparent;
+}
+
+@keyframes rotate {
+	100% {
+		transform: rotate(360deg);
+	}
+}
+
+@-webkit-keyframes rotate {
+	100% {
+		-webkit-transform: rotate(360deg);
+	}
+}
+
+@media (min-width: 1000px) {
+
+	.main-user-consent-request-popup-cont {
+		min-height: 400px;
+		min-width: 640px;
+	}
+
+	.main-user-consent-request-popup-text {
+		height: 240px;
+	}
+}
+
+.main-user-consent-request-announce{
+	line-height: 1.5;
+}
+.main-user-consent-request-announce:before{
+	content: "";
+	color: #fff;
+	font-family: FontAwesome;
+	display: inline-block;
+	float: left;
+	height: 16px;
+	width: 16px;
+	min-width: 16px;
+	line-height: 16px;
+	font-size: 12px;
+	text-align: center;
+	margin: 0 7px 0 0;
+	background-color: #fff;
+	border: 1px solid #C3CBCD;
+	position: relative;
+}
+.bx-sender-subscribe-agreement input[type=checkbox],
+.modal .modal-dialog input[type=checkbox],
+#bx-soa-orderSave input[type=checkbox]{
+	display: none;
+}
+#bx-soa-orderSave .main-user-consent-request-announce:before{
+	font-size: 12px;
+	content: '';
+}
+.bx-sender-subscribe-agreement input[type=checkbox]:checked + .main-user-consent-request-announce:before,
+.modal .modal-dialog input[type=checkbox]:checked + .main-user-consent-request-announce:before,
+#bx-soa-orderSave input[type=checkbox]:checked + .main-user-consent-request-announce:before {
+	background-color: #606DA6;
+  content: "";
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='9' viewBox='0 0 12 9' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10.6668 1.5L4.25016 7.91667L1.3335 5' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E%0A");
+  border-color: transparent;
+  background-size: 75% 75%;
+  background-repeat: no-repeat;
+  background-position: center;
+	border: none;
+}

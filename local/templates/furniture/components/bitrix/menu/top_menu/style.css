@@ -1,0 +1,31 @@
+header .menu.mobile {
+    display: none
+}
+
+header .top-menu li a {
+    font-weight: 500;
+    font-size: 11px;
+    line-height: 15px;
+    text-transform: uppercase;
+    color: var(--main_font_color);
+    display: block;
+    position: relative
+}
+
+header .top-menu li a:hover {
+    color: var(--main_color_hover);
+}
+
+header .top-menu li a:active {
+    color: var(--main_color_active);
+}
+
+header .top-auth a:hover, header .top-menu li a.selected {
+    color: var(--main_color_active);
+}
+
+@media (max-width: 1024px){
+  header .top-menu li a{
+    font-size: 10px;
+  }
+}

@@ -1,0 +1,96 @@
+.bx-breadcrumb {
+    border-bottom: 1px solid #cacaca;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.bx-breadcrumb:after, .bx-breadcrumb:before {
+    display: block;
+    clear: both;
+    content: " "
+}
+
+.bx-breadcrumb .left {
+    float: left
+}
+
+.bx-breadcrumb .right {
+    float: right;
+    width: 90%;
+    text-align: right;
+}
+
+.bx-breadcrumb a {
+    color: #1e1e1e;
+    opacity: .5;
+    -webkit-transition: .3s ease-out;
+    transition: .3s ease-out
+}
+
+.btn-back, .bx-breadcrumb a:hover {
+    opacity: 1
+}
+
+.bx-breadcrumb a:active {
+    color: #6290c3
+}
+
+.bx-breadcrumb .bx-breadcrumb-item {
+    /*float: left;*/
+    color: #999;
+    margin-right: 7px;
+    display: inline;
+}
+
+.btn-back, .bx-breadcrumb .bx-breadcrumb-item:last-child span {
+    color: #1e1e1e
+}
+
+.bx-breadcrumb .bx-breadcrumb-item:first-child {
+    margin-left: 0
+}
+
+.bx-breadcrumb .fa-angle-right {
+    margin-right: 5px
+}
+
+.btn-back {
+    display: block;
+    position: relative
+}
+
+.hint, .hint:after {
+    position: absolute
+}
+
+.btn-back span {
+    opacity: .5;
+    display: inline-block;
+    vertical-align: middle
+}
+
+.btn-back .hint {
+    width: 210px;
+    left: 0;
+    bottom: -35px
+}
+
+.btn-back .hint:after {
+    right: initial;
+    left: 19px
+}
+
+.btn-back:active .hint, .btn-back:hover .hint {
+    opacity: 1;
+    visibility: visible
+}
+
+.btn-back:active i.return, .btn-back:active span, .btn-back:hover i.return, .btn-back:hover span {
+    opacity: 1
+}
+
+.btn-back-mobile {
+    display: none
+}

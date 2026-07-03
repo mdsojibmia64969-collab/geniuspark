@@ -1,0 +1,73 @@
+.bx_profile .main-profile-block-date-info{
+	margin-bottom: 15px;
+}
+
+.bx_profile .main-profile-form-password-annotation{
+	font-family: Arial, Helvetica,sans-serif;
+	color: grey;
+	font-weight: lighter;
+	font-size: 12px;
+	margin-top: 15px;
+	margin-bottom: 0;
+}
+
+.bx_profile .main-profile-block-date-info, .bx_profile .form-group{
+	overflow-y: hidden;
+}
+@media (min-width: 992px)
+{
+	.text-md-right{
+		text-align: right;
+	}
+
+	.form-group{
+		display: table;
+		width: 100%;
+	}
+
+	.main-profile-form-label.text-md-right, input[class*="col-"] {
+		float: none !important;
+		display: table-cell;
+		vertical-align: middle;
+	}
+}
+
+.bx_profile .main-profile-social-block{
+	margin-top: 40px;
+}
+
+.bx_profile .form-group .form-control{
+	height: 40px;
+}
+
+.btn-outline-primary input{
+	background-color: transparent!important;
+	color: var(--main_font_color);
+	transition: .3s;
+}
+.btn-outline-primary input:hover{
+	color: #fff;
+}
+.btn-outline-primary input:active{
+	color: #fff;
+}
+.form__controls.password-form__controls{
+	display: flex;
+}
+.form__controls.password-form__controls .cancel{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+}
+.form__controls.password-form__controls .btn-outline-primary{
+	width: 100px;
+}
+.form__controls.password-form__controls .btn-outline-primary:before{
+	left: -10px;
+}
+.form__controls.password-form__controls input{
+	font-size: 12px;
+}
+.main-profile-social-block{
+	padding-left: 0px!important;
+}

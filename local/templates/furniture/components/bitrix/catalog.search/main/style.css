@@ -1,0 +1,168 @@
+a.search-page-params {
+	border-bottom: 1px dashed blue;
+	text-decoration: none;
+}
+div.search-page-params {
+	margin-top: 6px;
+}
+.search-item-rate {font-size: 11px;}
+
+#search-list .product-card {
+	padding: 15px;
+}
+.search-page .search_wrapper .search__input {
+	width: 100%;
+	margin-bottom: 15px;
+}
+.search-page .search_wrapper .search__input form input {
+	width: 100%;
+	height: 40px;
+	border-bottom: 1px solid #cccccc;
+	padding-left: 40px;
+}
+.search-page .search_wrapper .search__input form input:focus {
+	border-bottom: 1px solid var(--main_color);
+}
+.search-page .search_wrapper .search__input form {
+	height: 40px;
+	position: relative;
+}
+
+.search-language-guess {
+	margin-top: 10px;
+}
+
+.search-language-guess a {
+	color: var(--main_link_color);
+}
+
+.search-page .search_wrapper .search__input form .search-title-button {
+	position: absolute;
+	width: 28px;
+	height: 28px;
+	transform: translateY(-50%);
+	top: 50%;
+	left: 0;
+	background-color: transparent;
+	background-size: 18px;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 22 22' fill='none'%3E%3Cg%3E%3Cpath d='M9.68834 0C4.34633 0 0 4.34633 0 9.68834C0 15.0306 4.34633 19.3767 9.68834 19.3767C15.0306 19.3767 19.3767 15.0306 19.3767 9.68834C19.3767 4.34633 15.0306 0 9.68834 0ZM9.68834 17.5881C5.33246 17.5881 1.78862 14.0442 1.78862 9.68838C1.78862 5.33251 5.33246 1.78862 9.68834 1.78862C14.0442 1.78862 17.5881 5.33246 17.5881 9.68834C17.5881 14.0442 14.0442 17.5881 9.68834 17.5881Z' fill='%23000000'/%3E%3Cpath d='M21.738 20.4734L16.6106 15.346C16.2612 14.9966 15.6954 14.9966 15.346 15.346C14.9966 15.6951 14.9966 16.2615 15.346 16.6106L20.4734 21.738C20.6481 21.9126 20.8767 22 21.1057 22C21.3343 22 21.5633 21.9126 21.738 21.738C22.0874 21.3889 22.0874 20.8225 21.738 20.4734Z' fill='%23000000'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0'%3E%3Crect width='22' height='22' fill='black'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E");
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+.search-page .search_wrapper .search__input form .search-title-button:hover {
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 22 22' fill='none'%3E%3Cg%3E%3Cpath d='M9.68834 0C4.34633 0 0 4.34633 0 9.68834C0 15.0306 4.34633 19.3767 9.68834 19.3767C15.0306 19.3767 19.3767 15.0306 19.3767 9.68834C19.3767 4.34633 15.0306 0 9.68834 0ZM9.68834 17.5881C5.33246 17.5881 1.78862 14.0442 1.78862 9.68838C1.78862 5.33251 5.33246 1.78862 9.68834 1.78862C14.0442 1.78862 17.5881 5.33246 17.5881 9.68834C17.5881 14.0442 14.0442 17.5881 9.68834 17.5881Z' fill='%235262A6'/%3E%3Cpath d='M21.738 20.4734L16.6106 15.346C16.2612 14.9966 15.6954 14.9966 15.346 15.346C14.9966 15.6951 14.9966 16.2615 15.346 16.6106L20.4734 21.738C20.6481 21.9126 20.8767 22 21.1057 22C21.3343 22 21.5633 21.9126 21.738 21.738C22.0874 21.3889 22.0874 20.8225 21.738 20.4734Z' fill='%235262A6'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0'%3E%3Crect width='22' height='22' fill='black'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E");
+}
+.search-page .search_wrapper .search__input form .search-title-button:active {
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 22 22' fill='none'%3E%3Cg%3E%3Cpath d='M9.68834 0C4.34633 0 0 4.34633 0 9.68834C0 15.0306 4.34633 19.3767 9.68834 19.3767C15.0306 19.3767 19.3767 15.0306 19.3767 9.68834C19.3767 4.34633 15.0306 0 9.68834 0ZM9.68834 17.5881C5.33246 17.5881 1.78862 14.0442 1.78862 9.68838C1.78862 5.33251 5.33246 1.78862 9.68834 1.78862C14.0442 1.78862 17.5881 5.33246 17.5881 9.68834C17.5881 14.0442 14.0442 17.5881 9.68834 17.5881Z' fill='%2336406D'/%3E%3Cpath d='M21.738 20.4734L16.6106 15.346C16.2612 14.9966 15.6954 14.9966 15.346 15.346C14.9966 15.6951 14.9966 16.2615 15.346 16.6106L20.4734 21.738C20.6481 21.9126 20.8767 22 21.1057 22C21.3343 22 21.5633 21.9126 21.738 21.738C22.0874 21.3889 22.0874 20.8225 21.738 20.4734Z' fill='%2336406D'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0'%3E%3Crect width='22' height='22' fill='black'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E");
+}
+
+.search-page .sorting_box [id^=bx_incl_area] {
+	display: flex;
+	width: 100%;
+	justify-content: space-between;
+}
+
+.search-page .w1200 {
+	width: 100%;
+}
+
+.search-page .catalog-section-list {
+	padding-top: 10px;
+}
+
+.search-page .catalog-section.ss .catalog-section-row {
+	margin: 0 !important;
+}
+
+
+.search-page.no-gutters{
+	margin: 0!important;
+	padding: 0;
+}
+
+.search-page .sorting-box {
+	display: flex !important;
+}
+
+.search-page .catalog_section_option_block .sorting.l_option_box:last-child {
+	margin-left: 0;
+}
+
+
+@media screen and (max-width: 1024px){
+
+	#search-list .product-card {
+		flex: 0 0 33.3%;
+		max-width: 33.3%;
+	}
+}
+
+@media screen and (max-width: 768px) {
+	.favorite-element-container .title_box {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}
+
+@media screen and (max-width: 767.98px){
+
+	#search-list .product__list {
+		margin-left: -5px;
+		margin-right: -5px;
+		margin-top: 15px;
+	}
+
+	#search-list .product-card {
+		flex: 0 0 50%;
+		max-width: 50%;
+		padding: 5px;
+	}
+	#search-list .product-card .product_item_title {
+		width: calc(100% - 21px);
+	}
+	#search-list .favour-del:hover span {display: none;}
+	#search-list .product-item-label-ring.product-item-label-right {
+		left: auto;
+		right: 0;
+	}
+}
+
+
+
+.sorting_box{
+	display: flex;
+	justify-content: space-between!important;
+  background-color: #fff;
+  margin-left: 0px;
+  margin-right: 0px;
+  width: 100%;
+	background: #FFFFFF;
+	box-shadow: 0px 1px 4px rgb(0 0 0 / 10%);
+	z-index: 10;
+	margin: 25px 0;
+	padding: 15px 0;
+	align-items: center;
+}
+.l_option_box{
+	width: auto;
+}
+.r_option_box{
+	width: auto;
+}
+.search-page{
+	padding-bottom: 80px;
+}
+
+@media screen and (max-width: 575.98px) {
+
+	#search-list .product-card {
+		flex: 0 0 100%;
+		max-width: 100%;
+	}
+
+	.search-page{
+		padding-bottom: 0px;
+	}
+
+}

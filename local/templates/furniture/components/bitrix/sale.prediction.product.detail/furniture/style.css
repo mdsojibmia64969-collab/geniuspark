@@ -1,0 +1,51 @@
+.sale-prediction-container{
+	padding-left: 19px;
+	padding-right: 19px;
+}
+.sale-prediction-content{
+	margin-top: 10px;
+	position: relative;
+	padding-left: 45px;
+}
+
+#sale_prediction.sale-prediction-content:before{
+	position: absolute;
+	content: '';
+	width: 27px;
+	height: 100%;
+	left: 0;
+	top: 60%;
+	transform: translate(0%, -50%);
+	background-size: contain;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='37' height='44' fill='none' viewBox='0 0 37 44'%3E%3Cpath fill='%23FFD951' d='M32.375 44l-10.738-8.025H2.312C1.036 35.975 0 34.735 0 33.208V2.768C0 1.238 1.035 0 2.313 0h32.374C35.965 0 37 1.24 37 2.767v30.44c0 1.529-1.035 2.768-2.313 2.768h-2.312V44z'/%3E%3Cpath fill='%233D4158' d='M19.906 21.676h-2.812V9.02a1.406 1.406 0 012.812 0v12.656zM17.094 24.488h2.812v2.813h-2.812v-2.813z'/%3E%3C/svg%3E%0A");
+	background-repeat: no-repeat;
+}
+@media (min-width: 1865px) {
+	#sale_prediction .catalog-element-popup-info:before{
+		top: 120%;
+	}
+}
+#sale_prediction .catalog-element-popup-info {
+	font-size: 11px;
+	display: inline;
+	position: relative;
+}
+#sale_prediction .catalog-element-popup-info a {
+	border-bottom: 1px dashed var(--main_link_color);
+	color: var(--main_link_color);
+}
+#sale_prediction .catalog-element-popup-info a:active {
+	color: var(--main_color_active);
+	border-bottom: 1px dashed transparent;
+}
+#sale_prediction .catalog-element-popup-info a:hover{
+	color: var(--main_color_hover);
+	border-bottom: 1px dashed transparent;
+}
+.catalog-element-popup-element {
+	color: #E15757;
+	font-size: 11px;
+	display: inline-block;
+}
+
+

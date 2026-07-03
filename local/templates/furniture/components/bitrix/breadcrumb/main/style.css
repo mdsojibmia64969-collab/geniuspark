@@ -1,0 +1,51 @@
+.breadcrumbs {
+	padding: 8px 0;
+}
+
+.breadcrumbs_list .breadcrumbs_item {
+	display: inline;
+	vertical-align: middle;
+	position: relative;
+}
+
+.breadcrumbs_list .breadcrumbs_item i {
+	margin: 0 3px;
+	font-style: normal;
+	font-size: smaller;
+	color: var(--main_font_color);
+}
+
+.breadcrumbs_list .breadcrumbs_item span {
+	font-size: 12px;
+	color: var(--main_font_color);
+}
+.breadcrumbs_list .breadcrumbs_item a span {
+	font-weight: normal;
+}
+
+.breadcrumbs_list .breadcrumbs_item span {
+	font-weight: 500;
+}
+
+.breadcrumbs_list .breadcrumbs_item a span {
+	display: inline-block;
+	line-height: 13px;
+	-webkit-transition: .35s ease-in-out;
+	-moz-transition: .35s ease-in-out;
+	transition: .35s ease-in-out;
+}
+
+.breadcrumbs_list .breadcrumbs_item a:hover span {
+color: var(--main_color);
+}
+.breadcrumbs-wrapper .breadcrumbs {
+	display: block;
+	padding-left: 0;
+	padding-right: 0;
+}
+
+@media (max-width: 576px) {
+	.breadcrumbs {
+		padding: 8px 0;
+	}
+}

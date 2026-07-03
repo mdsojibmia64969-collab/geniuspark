@@ -1,0 +1,199 @@
+.sale-profile-detail-link-list{
+	margin-bottom: 20px;
+}
+.req{color:red;}
+
+.bx-slst .dropdown-block.bx-ui-slst-input-block{
+	border: 1px solid #CCD5DB;
+}
+
+.sale-personal-profile-detail-form-title-row h4{
+	margin-top: 30px;
+	margin-bottom: 10px;
+	text-align: left;
+}
+
+.sale-personal-profile-detail-input-file{
+	display: none !important;
+}
+
+.sale-personal-profile-detail-load-file-info{
+	margin-left: 5px;
+	font-size: 14px;
+	font-weight: normal;
+	line-height: 1.42857143;
+	cursor: pointer;
+}
+
+.sale-personal-profile-detail-load-file-cancel{
+	display: inline-block;
+	width: 18px;
+	height: 18px;
+	background: url(/bitrix/components/bitrix/sale.personal.profile.detail/templates/.default/images/sale-profile-detail-sprite.svg) 1px 1px no-repeat;
+	-webkit-transition: opacity .3s ease;
+	-moz-transition: opacity .3s ease;
+	transition: opacity .3s ease;
+	opacity: 1;
+	cursor: pointer;
+}
+
+.sale-personal-profile-hide{
+	display: none;
+}
+
+.sale-personal-profile-detail-load-file-cancel:hover{
+	opacity: 0.5;
+}
+
+.sale-personal-profile-btn-block{
+	margin-top: 40px;
+	padding-bottom: 20px;
+	display: flex;
+}
+
+
+.sale-personal-profile-btn-block input:first-child {
+	margin-left: 0;
+}
+
+.sale-personal-profile-btn-block input {
+	min-width: 200px;
+	margin-left: 5px;
+}
+.sale-personal-profile-detail-form-file{
+	padding-top: 15px;
+}
+.sale-personal-profile-detail-prop-img img{
+	max-width:100px;
+	max-height:100px;
+}
+.sale-profile-detail-form .form-group {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	max-width: 800px;
+}
+
+.btn.btn-cancel-prof {
+	background: #fff !important;
+	color: var(--main_color) !important;
+	border: 1px solid var(--main_color);
+}
+
+.btn.btn-cancel-prof:hover {
+	color: #fff!important;
+	background-image: var(--main_color) !important;
+}
+
+.btn.btn-cancel-prof:active {
+	color: #fff!important;
+	background-image: var(--main_color_active) !important;
+}
+
+.btn.btn-cancel-prof:focus {
+	color: #fff!important;
+	background-image: var(--main_color_active) !important;
+}
+
+.input-wrapper-detail-prof {
+	width: 100%;
+}
+
+.sale-personal-profile-detail-form-label.vertical-align-top{
+	vertical-align: top;
+}
+
+.sale-profile-detail-form .dropdown-block.bx-ui-sls-input-block {
+	display: block;
+	width: 100%;
+	height: 34px;
+	margin: 6px 0;
+	font-size: 14px;
+	line-height: 1.42857143;
+	color: #555;
+	background-color: #fff;
+	background-image: none;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	-webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075);
+	box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075);
+	-webkit-transition: border-color ease-in-out .15s, -webkit-box-shadow ease-in-out .15s;
+	-o-transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+	transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+}
+.location-block-wrapper-delimeter{
+	border-bottom: 2px solid #aeb1b3;
+	margin-bottom: 10px;
+	padding-bottom: 10px;
+}
+.sale-profile-detail-form .bx-sls .dropdown-fade2white
+{
+	height:30px;
+}
+.sale-profile-detail-form .input-add-multiple{
+	margin-top:10px;
+}
+.sale-personal-profile-detail-property-radio .radio input[type="radio"]{
+	position: relative;
+	margin-left: 0;
+}
+
+.input-group-addon .bx-calendar {
+	display: inline-block;
+	width: 18px;
+	height: 18px;
+	background: url(images/calendar.svg) no-repeat center;
+	background-size: 18px auto;
+}
+
+
+
+/*Furniture styles*/
+
+.sale-profile-detail-link-list {
+	font-size: 14px;
+	line-height: 18px;
+
+}
+
+.sale-profile-detail-link-list a {
+	color: var(--main_font_color);
+	position: relative;
+	border-bottom: 2px solid var(--main_color);
+	margin-left: 10px;
+	transition: 0.35s all ease;
+}
+
+.sale-profile-detail-link-list a:hover {
+	border-bottom: 2px solid transparent;
+	color: var(--main_font_color);
+}
+
+
+.sale-profile-detail-link-list a::before {
+	width: 5px;
+	height: 9px;
+	content: '';
+	left: -9px;
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	transition: 0.35s all ease;
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='5' height='9' viewBox='0 0 5 9' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M4.28796 1L1 4.28796L4.28796 7.57593' stroke='%233D4158' stroke-width='1.4'/%3e%3c/svg%3e");
+}
+
+.sale-profile-detail-link-list a:hover:before {
+	transform: translate(-100%, -50%);
+}
+
+@media (max-width: 700px) {
+	.sale-personal-profile-btn-block {
+		flex-direction: column;
+		justify-content: center;
+		padding-right: 0 !important;
+	}
+
+	.sale-personal-profile-btn-block input {
+		margin-left: 0;
+	}
+}

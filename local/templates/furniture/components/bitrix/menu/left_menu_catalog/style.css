@@ -1,0 +1,162 @@
+
+/*Submenu box*/
+.vertical-multilevel-menu li ul
+{
+	position:absolute;
+	/*top:-999em;*/
+	top:auto;
+	display: block;
+	z-index:500;
+	height:auto;
+	border:1px solid #C1C1C1;
+	border-bottom:none;
+	width:200px;
+	opacity: 0;
+	visibility: hidden;
+	/*transition: .3s ease-in-out;*/
+}
+
+/* Submenu Items */
+.vertical-multilevel-menu li a
+{
+	display: block;
+	text-decoration: none;
+	color: #4F4F4F;
+	font-weight:bold;
+	padding: 5px;
+	background:#F5F5F5;
+	border-bottom:1px solid #C1C1C1;
+}
+
+/*Items selected*/
+.vertical-multilevel-menu li a.item-selected
+{
+	background-color: #D6D6D6;
+}
+
+/*Items Hover */
+.vertical-multilevel-menu li a:hover
+{
+	background-color: #D6D6D6;
+}
+
+/*Rootmenu Items*/
+.vertical-multilevel-menu a.root-item
+{
+	color:#fff;
+	font-weight:bold;
+	font-size:12px;
+	padding:5px 0 7px 35px;
+	background:#61656A url(images/item_bg.gif) 0 0 no-repeat;
+	border:none;
+	box-sizing:border-box;
+	-moz-box-sizing:border-box;
+
+}
+
+/*Rootmenu Items hover*/
+.vertical-multilevel-menu a.root-item:hover, .vertical-multilevel-menu a.root-item-selected:hover
+{
+	background:#61656A url(images/item_bg.gif) 0 -26px no-repeat;
+}
+
+/*Rootmenu Items Selected*/
+.vertical-multilevel-menu a.root-item-selected
+{
+	color:#fff;
+	font-weight:bold;
+	font-size:12px;
+	padding:5px 0 7px 35px;
+	background:#61656A url(images/item_bg.gif) 0 -26px no-repeat;
+	border:none;
+	box-sizing:border-box;
+	-moz-box-sizing:border-box;
+
+}
+
+/*Parent item*/
+.vertical-multilevel-menu a.parent
+{
+	background: #F5F5F5 url(images/arrow.gif) center right no-repeat;
+	padding-right:10px;
+}
+
+/*Denied items*/
+.vertical-multilevel-menu a.denied
+{
+	background: #F5F5F5 url(images/lock.gif) center right no-repeat;
+	color:#DDDDDD;
+	padding-right:10px;
+}
+
+/* Holly Hack. IE Requirement \*/
+* html ul.vertical-multilevel-menu li { float: left; height: 1%; }
+* html ul.vertical-multilevel-menu li a { height: 1%; }
+/* End */
+
+
+/*Submenu margin*/
+.vertical-multilevel-menu li ul.root-item
+{
+	margin:-27px 0 0 210px;
+}
+
+.vertical-multilevel-menu li ul
+{
+	margin:-27px 0 0 133px;
+}
+
+/*Submenu hide*/
+.vertical-multilevel-menu li:hover ul ul,
+.vertical-multilevel-menu li.jsvhover ul ul,
+.vertical-multilevel-menu li:hover ul ul ul,
+.vertical-multilevel-menu li.jsvhover ul ul ul
+{
+	/*top:-999em;*/
+	display:none;
+}
+
+/*Submenu show*/
+.vertical-multilevel-menu li:hover ul,
+.vertical-multilevel-menu li.jsvhover ul,
+.vertical-multilevel-menu li li:hover ul,
+.vertical-multilevel-menu li li.jsvhover ul,
+.vertical-multilevel-menu li li li:hover ul,
+.vertical-multilevel-menu li li li.jsvhover ul
+{
+	/*z-index:1000;
+	top:auto;*/
+	opacity: 1;
+	visibility: visible;
+}
+
+
+.left_content_block .left_menu_box ul.vertical-multilevel-menu li a.open_list-menu {
+	width: 40px;
+	position: absolute;
+	right: 0;
+	top: 0;
+	display: block;
+	height: 40px;
+}
+
+.left_content_block .left_menu_box ul.vertical-multilevel-menu li i.in-menu {
+	position: absolute;
+	border: 5px solid transparent;
+	display: inline-block;
+	border-top: 6px solid #6290c3;
+	top: 17px !important;
+	right: 10px !important;
+	transition: ease-out .3s;
+}
+
+.left_content_block .left_menu_box ul.vertical-multilevel-menu li.opened-list_menu-in i.in-menu {
+	border: 5px solid transparent !important;
+	border-bottom: 6px solid #6290c3 !important;
+	top: 12px !important;
+
+}
+
+.left_content_block .left_menu_box ul.vertical-multilevel-menu li a.parent {
+	padding-right: 40px;
+}

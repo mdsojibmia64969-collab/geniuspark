@@ -1,0 +1,374 @@
+div.bx-auth input.bx-auth-input {
+  vertical-align: middle;
+}
+
+div.bx-auth span.bx-auth-secure {
+  background-color: #FFFAE3;
+  border: 1px solid #DEDBC8;
+  padding: 2px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+div.bx-auth div.bx-auth-secure-icon {
+  background-image: url(images/sec.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 19px;
+  height: 18px;
+}
+
+div.bx-auth div.bx-auth-secure-unlock {
+  background-image: url(images/sec-unlocked.png);
+}
+
+.auth-form-box {
+    max-width: 500px;
+    margin-bottom: 80px;
+}
+
+@-webkit-keyframes autofill {
+    to {
+        color: inherit;
+        background: rgba(255, 255, 255, 1);
+    }
+}
+
+input:-webkit-autofill {
+    -webkit-animation-name: autofill;
+    -webkit-animation-fill-mode: both;
+}
+
+.auth-form-box .account-form .form__widget-box {
+    display: block;
+}
+
+.auth-form-box .text_box {
+    margin-bottom: 20px;
+}
+
+.account-form .form__widget-box .text-field, .form__widget_birthday input {
+    width: 100%;
+    height: 34px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 14px;
+    color: var(--main_font_color);
+    padding: 0 10px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+.account-form .form__widget-label {
+    width: 100%;
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 34px;
+}
+
+.account-form .form__controls {
+    margin-top: 50px;
+}
+
+.account-form .account-form__button, .account-form .btn-form__control, .order__info .btn-form__controls a {
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 14px;
+    padding: 4px 10px;
+    font-weight: 300;
+    cursor: pointer;
+}
+
+.account-form .btn-form__control, .order__info .btn-form__controls a {
+    height: 40px;
+    width: 190px;
+    padding: 0px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.order__info .btn-form__controls a {
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.account-form .btn-form__control input.cancel {
+    background-color: transparent;
+    border: none;
+    width: 100%;
+    height: 100%;
+    color: var(--main_color);
+}
+.account-form .btn-form__control:hover input.cancel {
+    color: #fff;
+    background-color: var(--main_color_hover);
+}
+.account-form .btn-form__control:active input.cancel,
+.account-form .btn-form__control:focus input.cancel{
+  color: #fff;
+  background-color: var(--main_color_active);
+}
+.account-form .bx-authform-starrequired {
+    color: #ff6150;
+    font-size: 16px;
+}
+
+.account-form .bx-authform-required {
+    margin-top: 0;
+    padding-bottom: 0;
+}
+
+.account-form .login-link.reg-form-link {
+    margin: 0;
+    padding: 0;
+}
+
+.account-form .login-link {
+    display: block;
+    float: right;
+    padding: 5px 0;
+    font-weight: 300;
+    font-size: 14px;
+    margin: 10px 0;
+    margin-bottom: 0px;
+}
+
+.account-form .login-link span {
+    border-bottom: 1px solid;
+    -webkit-transition: .3s ease-out;
+    transition: .3s ease-out;
+    color: var(--main_font_color);
+}
+
+.account-form .login-link.auth {
+    float: left;
+}
+
+.account-form .login-link:hover span {
+    border-bottom-color: transparent;
+}
+
+.form__checkbox input[type='checkbox'] {
+    display: none;
+}
+
+.form__checkbox .form__checkbox-label {
+    font-weight: normal;
+}
+
+.form__checkbox .form__checkbox-text {
+    display: inline;
+    vertical-align: middle;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+@media (max-width: 1024px){
+  .form__checkbox .form__checkbox-text{
+    position: relative;
+    top: 2px;
+    left: -6px;
+  }
+}
+
+.form__checkbox .form__checkbox-check {
+    display: inline-block;
+    vertical-align: middle;
+    width: 15px;
+    height: 15px;
+    border: solid 1px #bdbdbd;
+    margin-right: 3px;
+    position: relative;
+    cursor: pointer;
+}
+.form__checkbox input[type='checkbox']:checked + .form__checkbox-label .form__checkbox-check{
+  border-color: #606DA6;
+}
+.form__checkbox input[type='checkbox']:checked + .form__checkbox-label .form__checkbox-check:before {
+  background-color: #606DA6;
+  content: "";
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='9' viewBox='0 0 12 9' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10.6668 1.5L4.25016 7.91667L1.3335 5' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E%0A");
+  border-color: transparent;
+  background-size: 85% 85%;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  left: -1px;
+  top: -1px;
+}
+
+.bx-authform-description-container {
+    color: grey;
+    font-weight: lighter;
+    font-size: 12px;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+/* endregion */
+
+/* region favourite */
+
+.bx-sbb-empty-cart-container {
+    margin: 50px 0;
+}
+
+.bx-sbb-empty-cart-text {
+    font-size: 36px;
+    text-align: center;
+    color: #bababa;
+    margin-bottom: 42px;
+}
+.bx-sbb-empty-cart-text .big-text {
+    margin-bottom: 15px;
+}
+.bx-sbb-empty-cart-text .small-text .fa {
+    padding: 7px;
+    border-radius: 50%;
+    border: 1px solid;
+    font-size: 13px;
+}
+
+.bx-sbb-empty-cart-text .small-text {
+    color: #aaa;
+    font-size: 16px;
+}
+
+.bx-sbb-empty-cart-btn {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.bx-sbb-empty-cart-desc .fa {
+    font-size: 16px;
+}
+
+.favourite .bx-sbb-empty-cart-text {
+    margin-bottom: 15px;
+}
+
+/* endregion */
+
+/* region orders list */
+
+.sale-order-list-item {
+    margin-bottom: 20px;
+}
+.sale-order-list-inner-title-line-item {
+    display: block;
+    padding: 10px 15px;
+    background-color: whitesmoke;
+    color: #000;
+    text-transform: uppercase;
+}
+
+.sale-order-list-button-container {
+    margin: 20px 0 15px;
+}
+
+.sale-order-list-button-container .btn-green-gradient {
+    padding: 6px 20px 5px;
+    display: block;
+}
+
+.sale-order-list-inner-row-template .row {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.sale-order-payment-change-pp-list {
+    margin-top: 15px;
+}
+
+.sale-order-list-status-restricted, .sale-order-list-status-alert, .sale-order-list-status-success {
+    margin-left: 5px;
+}
+
+.sale-order-detail h1 {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.sale-order-list-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sale-order-link {
+    font-size: 14px;
+}
+
+.sale-order-list-cancel-link{
+  color: var(--main_color);
+}
+.sale-order-list-cancel-link:hover {
+    color: var(--main_color_hover);
+}
+.sale-order-list-cancel-link:active,
+.sale-order-list-cancel-link:focus{
+  color: var(--main_color_active);
+}
+.sale-order-list-cancel-link {
+    border-bottom-color: var(--main_color);
+}
+
+.sale-order-link:hover {
+    border-bottom-color: transparent;
+}
+
+.sale-order-detail-more-info-details-title {
+    margin-bottom: 10px;
+}
+
+.sale-order-detail-more-links {
+    margin-bottom: 20px;
+}
+
+.sale-order-detail-more-info-details-table {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.sale-order-detail-prop-name, .sale-order-detail-prop-value {
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: normal;
+}
+
+.sale-order-detail-prop-name {
+    font-weight: bold;
+}
+
+.order__info .btn-form__controls, .sale-order-detail-section-title, .bx-order-cancel {
+    margin: 15px 0;
+}
+
+.bx-order-cancel p {
+    margin: 8px 0;
+}
+
+.bx-order-cancel textarea.form-control {
+    resize: none;
+    height: 250px;
+    border-radius: 0;
+    margin: 10px 0 20px;
+}
+
+textarea:focus, input[type=text]:focus, .form-control:focus, .ec-input-param:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+

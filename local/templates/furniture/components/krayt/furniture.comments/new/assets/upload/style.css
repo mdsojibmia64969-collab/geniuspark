@@ -1,0 +1,118 @@
+.error-video {
+    background-color: #fff;
+    color: red;
+    border: 1px solid red;
+    padding: 5px;
+    text-align: center;
+    margin-top: 15px;
+    display: none;
+}
+
+.ec-comment-upload-drop-area {
+    position: relative;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    gap: 24px;
+    background-image: repeating-linear-gradient(0deg, #e0e3ff, #e0e3ff 10px, transparent 10px, transparent 20px, #e0e3ff 20px), repeating-linear-gradient(90deg, #e0e3ff, #e0e3ff 10px, transparent 10px, transparent 20px, #e0e3ff 20px), repeating-linear-gradient(180deg, #e0e3ff, #e0e3ff 10px, transparent 10px, transparent 20px, #e0e3ff 20px), repeating-linear-gradient(270deg, #e0e3ff, #e0e3ff 10px, transparent 10px, transparent 20px, #e0e3ff 20px);
+    background-size: 1px 100%, 100% 1px, 1px 100% , 100% 1px;
+    background-position: 0 0, 0 0, 100% 0, 0 100%;
+    background-repeat: no-repeat;
+}
+.ec-comment-upload-drop-area:hover,
+.ec-comment-upload-drop-area.active {
+    background-image: repeating-linear-gradient(0deg, #5262a6, #5262a6 10px, transparent 10px, transparent 20px, #5262a6 20px), repeating-linear-gradient(90deg, #5262a6, #5262a6 10px, transparent 10px, transparent 20px, #5262a6 20px), repeating-linear-gradient(180deg, #5262a6, #5262a6 10px, transparent 10px, transparent 20px, #5262a6 20px), repeating-linear-gradient(270deg, #5262a6, #5262a6 10px, transparent 10px, transparent 20px, #5262a6 20px);
+    background-size: 1px 100%, 100% 1px, 1px 100% , 100% 1px;
+    background-position: 0 0, 0 0, 100% 0, 0 100%;
+    background-repeat: no-repeat;
+}
+.ec-comment-upload-drop-area input {
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+}
+
+.ec-drop-area-image-text {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    cursor: pointer
+}
+
+.ec-drop-area-image {
+
+}
+
+.ec-drop-area-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.ec-drop-area-text-top {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    color: #000000;
+}
+.ec-drop-area-text-bottom {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 16px;
+    color: #808080;
+}
+
+.ec-drop-area-items {
+    display: none;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.ec-drop-area-items li {
+    position: relative;
+    width: 32px;
+    height: 32px;
+    background-color: #eaecfe;
+}
+.ec-drop-area-items li .remove {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 20px;
+    height: 20px;
+    background-color: #fff;
+    cursor: pointer;
+}
+.ec-drop-area-items li .remove::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOCIgaGVpZ2h0PSI4IiB2aWV3Qm94PSIwIDAgOCA4IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNMC44NTM1NTMgMC4xNDY0NDdDMC42NTgyOTEgLTAuMDQ4ODE1NSAwLjM0MTcwOSAtMC4wNDg4MTU1IDAuMTQ2NDQ3IDAuMTQ2NDQ3Qy0wLjA0ODgxNTUgMC4zNDE3MDkgLTAuMDQ4ODE1NSAwLjY1ODI5MSAwLjE0NjQ0NyAwLjg1MzU1M0wzLjI5MjkzIDQuMDAwMDRMMC4xNDY0NDcgNy4xNDY1MkMtMC4wNDg4MTUzIDcuMzQxNzggLTAuMDQ4ODE1NSA3LjY1ODM3IDAuMTQ2NDQ3IDcuODUzNjNDMC4zNDE3MDkgOC4wNDg4OSAwLjY1ODI5MSA4LjA0ODg5IDAuODUzNTUzIDcuODUzNjNMNC4wMDAwNCA0LjcwNzE0TDcuMTQ2NDUgNy44NTM1NUM3LjM0MTcxIDguMDQ4ODIgNy42NTgyOSA4LjA0ODgyIDcuODUzNTUgNy44NTM1NUM4LjA0ODgyIDcuNjU4MjkgOC4wNDg4MiA3LjM0MTcxIDcuODUzNTUgNy4xNDY0NUw0LjcwNzE0IDQuMDAwMDRMNy44NTM1NSAwLjg1MzYyOUM4LjA0ODgyIDAuNjU4MzY3IDguMDQ4ODIgMC4zNDE3ODQgNy44NTM1NSAwLjE0NjUyMkM3LjY1ODI5IC0wLjA0ODc0IDcuMzQxNzEgLTAuMDQ4NzQgNy4xNDY0NSAwLjE0NjUyMkw0LjAwMDA0IDMuMjkyOTNMMC44NTM1NTMgMC4xNDY0NDdaIiBmaWxsPSJibGFjayIvPgo8L3N2Zz4K");
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+.ec-drop-area-items li .no-preview {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODQgNTEyIj48IS0tISBGb250IEF3ZXNvbWUgUHJvIDYuNC4wIGJ5IEBmb250YXdlc29tZSAtIGh0dHBzOi8vZm9udGF3ZXNvbWUuY29tIExpY2Vuc2UgLSBodHRwczovL2ZvbnRhd2Vzb21lLmNvbS9saWNlbnNlIChDb21tZXJjaWFsIExpY2Vuc2UpIENvcHlyaWdodCAyMDIzIEZvbnRpY29ucywgSW5jLiAtLT48cGF0aCBkPSJNMzQyLjYgMTUwLjZjMTIuNS0xMi41IDEyLjUtMzIuOCAwLTQ1LjNzLTMyLjgtMTIuNS00NS4zIDBMMTkyIDIxMC43IDg2LjYgMTA1LjRjLTEyLjUtMTIuNS0zMi44LTEyLjUtNDUuMyAwcy0xMi41IDMyLjggMCA0NS4zTDE0Ni43IDI1NiA0MS40IDM2MS40Yy0xMi41IDEyLjUtMTIuNSAzMi44IDAgNDUuM3MzMi44IDEyLjUgNDUuMyAwTDE5MiAzMDEuMyAyOTcuNCA0MDYuNmMxMi41IDEyLjUgMzIuOCAxMi41IDQ1LjMgMHMxMi41LTMyLjggMC00NS4zTDIzNy4zIDI1NiAzNDIuNiAxNTAuNnoiLz48L3N2Zz4=");
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+.ec-drop-area-items li video,
+.ec-drop-area-items li img {
+    max-width: none;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center center;
+}

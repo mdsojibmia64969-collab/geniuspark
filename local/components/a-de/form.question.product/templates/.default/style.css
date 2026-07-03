@@ -1,0 +1,60 @@
+.question-form-msg {
+    width: 100%;
+    text-align: center;
+    background-color: #fff;
+    z-index: 5;
+    display: none;
+    line-height: 18px;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    padding-top: 74px;
+}
+.question-form-msg span{
+    position: relative;
+    top: 5%;
+    font-size: 16px;
+    color: var(--main_font_color);
+}
+.question-form-msg span:before {
+    position: absolute;
+    content: '';
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='76' height='76' viewBox='0 0 76 76' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='38' cy='38' r='37' fill='%2391D667' fill-opacity='0.08' stroke='%2391D667' stroke-width='2'/%3e%3cpath d='M60.2317 23.9967L33.556 50.6724L21.4997 38.6161' stroke='%2391D667' stroke-width='2'/%3e%3c/svg%3e");
+    width: 76px;
+    height: 76px;
+    background-size: contain;
+    top: -105px;
+    left: 50%;
+    transform: translateX(-58%);
+}
+
+.ask-popup .question-form-msg {
+
+}
+.ask-popup.form-success-send .question-form-msg {
+    display: flex;
+}
+.ask-popup.form-success-send form.form-ask {
+    display: none;
+}
+
+button.form-ask__submit {
+    cursor: pointer;
+}
+
+.askPopup .alert {
+    display: none;
+}
+.askPopup .alert.view {
+    display: block;
+}
+
+.form-ask-captcha .form-ask-captcha-base {
+    display: flex;
+    gap: 12px;
+}
+.form-ask-captcha .captchaYandexClass.smart-captcha {
+    margin: 0 auto;
+    margin-bottom: 17px;
+    width: 100%;
+}

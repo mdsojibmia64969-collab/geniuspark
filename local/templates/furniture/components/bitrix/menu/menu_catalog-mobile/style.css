@@ -1,0 +1,6 @@
+.root-item-menu{
+	display: none;
+}
+.vertical-multilevel-menu > li{
+	padding: 10px 0;
+}
